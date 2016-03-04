@@ -1,4 +1,4 @@
-1. index - check for .bkup_config, display defaults2. 
+1. index - check for .bkup_profile, display defaults2. 
 	* os
 	* env
 	* full name
